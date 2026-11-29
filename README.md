@@ -15,6 +15,15 @@ View your app in AI Studio: https://ai.studio/apps/5c2fdbf7-d07c-436b-99b1-82768
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+2. Copy [.env.example](.env.example) to `.env` and set `GEMINI_API_KEY` to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Deploy on Render
+
+This app requires a Node.js host for its Express API and live WebSocket features; GitHub Pages only serves static files.
+
+1. Push this repository to GitHub.
+2. In Render, create a new Blueprint and select this repository. Render uses [render.yaml](render.yaml) to build and start the app.
+3. Enter your Gemini API key when prompted for `GEMINI_API_KEY`. Keep it in Render's environment settings; do not commit it.
+4. Open the service URL shown by Render after deployment completes.
