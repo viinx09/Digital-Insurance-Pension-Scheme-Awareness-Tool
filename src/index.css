@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-950: #08241E;
+  --color-forest-900: #0F3D34;
+  --color-forest-800: #165246;
+  --color-forest-700: #1E6B5C;
+  --color-forest-600: #288270;
+  --color-forest-300: #8ABFB3;
+  --color-forest-200: #C2DFD8;
+  --color-forest-100: #DCEEE9;
+  --color-forest-50: #EFF7F4;
+
+  --color-stone-950: #18201C;
+  --color-stone-900: #242E29;
+  --color-stone-700: #424F48;
+  --color-stone-600: #5B6861;
+  --color-stone-500: #727E78;
+  --color-stone-400: #9AA39E;
+  --color-stone-300: #CEC7B8;
+  --color-stone-200: #E2DCD0;
+  --color-stone-100: #EFECE4;
+  --color-stone-50: #F8F6F1;
+
+  --color-ochre-800: #92400E;
+  --color-ochre-700: #B45309;
+  --color-ochre-100: #FEF3C7;
+  --color-ochre-50: #FFFBEB;
+
+  --font-display: "Fraunces", "Noto Sans Devanagari", "Noto Sans Kannada", Georgia, serif;
+  --font-body: "DM Sans", "Noto Sans Devanagari", "Noto Sans Kannada", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    background-color: var(--color-stone-50);
+    color: var(--color-stone-950);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #08241E !important;
+  }
+}
