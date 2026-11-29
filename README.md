@@ -26,4 +26,5 @@ This app requires a Node.js host for its Express API and live WebSocket features
 1. Push this repository to GitHub.
 2. In Render, create a new Blueprint and select this repository. Render uses [render.yaml](render.yaml) to build and start the app.
 3. Enter your Gemini API key when prompted for `GEMINI_API_KEY`. Keep it in Render's environment settings; do not commit it.
-4. Open the service URL shown by Render after deployment completes.
+4. Review Render's Starter plan pricing and confirm the paid service.
+5. Open the service URL shown by Render after deployment completes.

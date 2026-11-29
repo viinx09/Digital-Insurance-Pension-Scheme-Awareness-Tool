@@ -2,7 +2,7 @@ services:
   - type: web
     name: digital-insurance-pension-awareness-tool
     runtime: node
-    plan: free
+    plan: starter
     buildCommand: npm ci && npm run build
     startCommand: npm start
     healthCheckPath: /api/health
