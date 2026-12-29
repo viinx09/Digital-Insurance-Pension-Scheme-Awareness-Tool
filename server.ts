@@ -141,6 +141,7 @@ async function withTransientRetry<T>(fn: () => Promise<T>, maxRetries = 2): Prom
 async function startServer() {
   const app = express();
   app.use(express.json({ limit: '1mb' }));
+  app.use('/downloads', express.static(path.resolve(__dirname, 'downloads'), { fallthrough: false }));
 
   app.get('/api/health', (_req: Request, res: Response) => {
     const hasKey =

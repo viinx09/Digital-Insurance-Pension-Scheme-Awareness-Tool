@@ -40,7 +40,11 @@ export function Navbar({ t, activePage, onNavigate }: NavbarProps) {
           aria-current={activePage === 'home' ? 'page' : undefined}
           className="font-display text-[17px] sm:text-xl font-bold tracking-tight text-forest-950 whitespace-nowrap truncate focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest-800 rounded"
         >
-          {t.brandName}
+          <img
+            src="/icons/suraksha-setu-logo.svg"
+            alt="SURAKSHA SETU INDIA - Insurance & Pension for Every Indian"
+            className="h-9 w-auto max-w-[180px] sm:h-10 sm:max-w-[220px]"
+          />
         </a>
 
         {/* Zone 2: Concise single-line navigation links */}

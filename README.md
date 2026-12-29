@@ -29,6 +29,10 @@ The site can be installed as a Progressive Web App (PWA) from a secure HTTPS dep
 
 The APK is a debug build and requires an internet connection. The PWA shell can open offline after it has loaded once, but live AI and server-backed features require an internet connection. PWA installation does not require an app-store developer account.
 
+The website serves the downloadable APK from `downloads\suraksha-setu.apk`; it is kept outside the Vite public assets so Android builds do not bundle a copy of the APK inside themselves.
+
+The app icon and website wordmark use a shield-shaped double-S emblem with a family motif and navy, blue, saffron, and green accents. The wordmark reads “SURAKSHA SETU INDIA” without a tagline.
+
 ## Build the Android APK
 
 Install Java and the Android SDK, then from the project root run:

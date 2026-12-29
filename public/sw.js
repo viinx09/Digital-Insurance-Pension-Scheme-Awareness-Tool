@@ -1,4 +1,4 @@
-const CACHE_NAME = 'suraksha-setu-shell-v1';
+const CACHE_NAME = 'suraksha-setu-shell-v3';
 const APP_SHELL = [
   '/',
   '/index.html',
@@ -7,6 +7,7 @@ const APP_SHELL = [
   '/icons/icon-180.png',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
+  '/icons/suraksha-setu-logo.svg',
 ];
 
 self.addEventListener('install', (event) => {
@@ -40,6 +41,7 @@ self.addEventListener('fetch', (event) => {
   if (
     request.method !== 'GET' ||
     url.origin !== self.location.origin ||
+    url.pathname.startsWith('/downloads/') ||
     url.pathname === '/api' ||
     url.pathname.startsWith('/api/') ||
     url.pathname === '/live'

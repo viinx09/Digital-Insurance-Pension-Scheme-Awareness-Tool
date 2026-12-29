@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" role="img" aria-labelledby="title">
+  <title id="title">SURAKSHA SETU INDIA</title>
+  <defs>
+    <linearGradient id="shield" x1="25" y1="15" x2="211" y2="211" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#112642"/>
+      <stop offset=".54" stop-color="#1767B7"/>
+      <stop offset="1" stop-color="#172D4C"/>
+    </linearGradient>
+    <linearGradient id="ssBlue" x1="69" y1="57" x2="168" y2="129" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4BE0EF"/>
+      <stop offset=".5" stop-color="#2089EF"/>
+      <stop offset="1" stop-color="#38D2ED"/>
+    </linearGradient>
+    <linearGradient id="ssWarm" x1="165" y1="58" x2="73" y2="132" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9A640"/>
+      <stop offset=".5" stop-color="#F27C38"/>
+      <stop offset="1" stop-color="#21A875"/>
+    </linearGradient>
+    <linearGradient id="family" x1="90" y1="132" x2="144" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C8F4FF"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4 8) scale(.43)">
+    <path d="M256 60 401 112v124c0 91-54 156-145 213-91-57-145-122-145-213V112z" fill="url(#shield)" stroke="#51D7EC" stroke-opacity=".65" stroke-width="8"/>
+    <path d="M174 177c13-36 52-63 91-53 27 7 47 27 47 51 0 30-31 46-65 54-41 10-69 28-65 56 5 31 42 48 76 35 25-10 43-29 51-51" fill="none" stroke="#102743" stroke-linecap="round" stroke-linejoin="round" stroke-width="38"/>
+    <path d="M174 177c13-36 52-63 91-53 27 7 47 27 47 51 0 30-31 46-65 54-41 10-69 28-65 56 5 31 42 48 76 35 25-10 43-29 51-51" fill="none" stroke="url(#ssBlue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M337 173c-13-36-52-63-91-53-27 7-47 27-47 51 0 30 31 46 65 54 41 10 69 28 65 56-5 31-42 48-76 35-25-10-43-29-51-51" fill="none" stroke="#102743" stroke-linecap="round" stroke-linejoin="round" stroke-width="38"/>
+    <path d="M337 173c-13-36-52-63-91-53-27 7-47 27-47 51 0 30 31 46 65 54 41 10 69 28 65 56-5 31-42 48-76 35-25-10-43-29-51-51" fill="none" stroke="url(#ssWarm)" stroke-linecap="round" stroke-linejoin="round" stroke-width="27"/>
+    <g fill="url(#family)" stroke="#173357" stroke-width="5">
+      <circle cx="256" cy="303" r="15"/>
+      <circle cx="215" cy="315" r="12"/>
+      <circle cx="297" cy="315" r="12"/>
+    </g>
+    <path d="M226 364c2-22 14-35 30-35s28 13 30 35m-87 0c2-17 10-27 22-29m70 29c-2-17-10-27-22-29" fill="none" stroke="url(#family)" stroke-linecap="round" stroke-linejoin="round" stroke-width="13"/>
+    <path d="M199 376h114" fill="none" stroke="url(#ssWarm)" stroke-linecap="round" stroke-width="7"/>
+  </g>
+  <text x="247" y="106" fill="#142C46" font-family="Arial, Helvetica, sans-serif" font-size="61" font-weight="800" letter-spacing="2">SUR<tspan fill="#ED8B32">A</tspan>KSHA SETU</text>
+  <path d="M426 161h60" fill="none" stroke="#ED8B32" stroke-linecap="round" stroke-width="5"/>
+  <text x="510" y="174" fill="#16845A" font-family="Arial, Helvetica, sans-serif" font-size="47" font-weight="700" letter-spacing="10">INDIA</text>
+  <path d="M697 161h60" fill="none" stroke="#16845A" stroke-linecap="round" stroke-width="5"/>
+</svg>
