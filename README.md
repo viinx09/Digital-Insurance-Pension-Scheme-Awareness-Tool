@@ -23,10 +23,25 @@ View your app in AI Studio: https://ai.studio/apps/5c2fdbf7-d07c-436b-99b1-82768
 
 The site can be installed as a Progressive Web App (PWA) from a secure HTTPS deployment:
 
-- **Android:** Open the site in Chrome and choose **Install app** or **Add to Home screen** from the browser menu.
+- **Android APK:** Open the site in an Android browser, tap **Download Android APK**, then open `Suraksha-Setu.apk` from Downloads and confirm **Install**. Android may ask you to allow installs from that browser.
+- **Android PWA:** Open the site in Chrome and choose **Install app** or **Add to Home screen** from the browser menu.
 - **iPhone/iPad:** Open the site in Safari, tap **Share**, then choose **Add to Home Screen**.
 
-The app shell can open offline after it has loaded once, but live AI and server-backed features require an internet connection. PWA installation does not require an app-store developer account.
+The APK is a debug build and requires an internet connection. The PWA shell can open offline after it has loaded once, but live AI and server-backed features require an internet connection. PWA installation does not require an app-store developer account.
+
+## Build the Android APK
+
+Install Java and the Android SDK, then from the project root run:
+
+```powershell
+npm install
+npm run build
+node .\node_modules\@capacitor\cli\bin\capacitor sync android
+Set-Location android
+.\gradlew.bat assembleDebug
+```
+
+The debug APK is written to `android\app\build\outputs\apk\debug\app-debug.apk`. This APK opens the hosted Suraksha Setu site, so it needs an internet connection.
 
 ## Deploy on Render
 

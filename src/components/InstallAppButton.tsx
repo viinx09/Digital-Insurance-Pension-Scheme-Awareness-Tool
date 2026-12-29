@@ -1,4 +1,5 @@
 import { Download, X } from 'lucide-react';
+import { Capacitor } from '@capacitor/core';
 import { useEffect, useState } from 'react';
 import { TranslationBundle } from '../data/translations';
 
@@ -15,6 +16,7 @@ export function InstallAppButton({ t }: InstallAppButtonProps) {
   const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [showInstructions, setShowInstructions] = useState(false);
   const [isInstalled, setIsInstalled] = useState(false);
+  const isAndroid = /android/i.test(navigator.userAgent);
 
   useEffect(() => {
     const displayMode = window.matchMedia('(display-mode: standalone)');
@@ -64,7 +66,23 @@ export function InstallAppButton({ t }: InstallAppButtonProps) {
     }
   };
 
-  if (isInstalled) return null;
+  if (Capacitor.isNativePlatform() || (isInstalled && !isAndroid)) return null;
+
+  if (isAndroid) {
+    return (
+      <a
+        href="/downloads/suraksha-setu.apk"
+        download="Suraksha-Setu.apk"
+        aria-label={t.androidButton}
+        title={t.androidButton}
+        className="inline-flex items-center gap-2 rounded-md border border-forest-800 px-2.5 py-2 text-sm font-semibold text-forest-900 transition-colors hover:bg-forest-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-800"
+      >
+        <Download className="h-4 w-4" aria-hidden="true" />
+        <span className="sm:hidden">APK</span>
+        <span className="hidden sm:inline">{t.androidButton}</span>
+      </a>
+    );
+  }
 
   const isIos =
     /iphone|ipad|ipod/i.test(navigator.userAgent) ||

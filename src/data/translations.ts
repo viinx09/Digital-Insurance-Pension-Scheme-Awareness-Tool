@@ -13,6 +13,7 @@ export interface TranslationBundle {
   };
   install: {
     button: string;
+    androidButton: string;
     iosInstructions: string;
     browserInstructions: string;
     dismiss: string;
@@ -127,6 +128,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     },
     install: {
       button: 'Install app',
+      androidButton: 'Download Android APK',
       iosInstructions: 'In Safari, tap Share, then choose Add to Home Screen.',
       browserInstructions: 'Open your browser menu and choose Install app or Add to Home screen.',
       dismiss: 'Got it',
@@ -253,6 +255,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     },
     install: {
       button: 'ऐप इंस्टॉल करें',
+      androidButton: 'Android ऐप डाउनलोड करें',
       iosInstructions: 'Safari में Share टैप करें, फिर Add to Home Screen चुनें।',
       browserInstructions: 'ब्राउज़र मेनू खोलें और Install app या Add to Home screen चुनें।',
       dismiss: 'ठीक है',
@@ -379,6 +382,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     },
     install: {
       button: 'ಆ್ಯಪ್ ಸ್ಥಾಪಿಸಿ',
+      androidButton: 'Android ಆ್ಯಪ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ',
       iosInstructions: 'Safari ನಲ್ಲಿ Share ಒತ್ತಿ, ನಂತರ Add to Home Screen ಆಯ್ಕೆಮಾಡಿ.',
       browserInstructions: 'ಬ್ರೌಸರ್ ಮೆನು ತೆರೆಯಿರಿ ಮತ್ತು Install app ಅಥವಾ Add to Home screen ಆಯ್ಕೆಮಾಡಿ.',
       dismiss: 'ಸರಿ',
