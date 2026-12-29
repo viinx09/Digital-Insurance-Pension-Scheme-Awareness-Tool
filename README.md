@@ -19,6 +19,15 @@ View your app in AI Studio: https://ai.studio/apps/5c2fdbf7-d07c-436b-99b1-82768
 3. Run the app:
    `npm run dev`
 
+## Install on a phone
+
+The site can be installed as a Progressive Web App (PWA) from a secure HTTPS deployment:
+
+- **Android:** Open the site in Chrome and choose **Install app** or **Add to Home screen** from the browser menu.
+- **iPhone/iPad:** Open the site in Safari, tap **Share**, then choose **Add to Home Screen**.
+
+The app shell can open offline after it has loaded once, but live AI and server-backed features require an internet connection. PWA installation does not require an app-store developer account.
+
 ## Deploy on Render
 
 This app requires a Node.js host for its Express API and live WebSocket features; GitHub Pages only serves static files.
