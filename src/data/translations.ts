@@ -11,6 +11,12 @@ export interface TranslationBundle {
     initiatives: string;
     checkEligibilityCta: string;
   };
+  install: {
+    button: string;
+    iosInstructions: string;
+    browserInstructions: string;
+    dismiss: string;
+  };
   hero: {
     kicker: string;
     title: string;
@@ -118,6 +124,12 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
       advisor: 'AI Advisor',
       initiatives: 'Initiatives',
       checkEligibilityCta: 'Check Eligibility',
+    },
+    install: {
+      button: 'Install app',
+      iosInstructions: 'In Safari, tap Share, then choose Add to Home Screen.',
+      browserInstructions: 'Open your browser menu and choose Install app or Add to Home screen.',
+      dismiss: 'Got it',
     },
     hero: {
       kicker: 'Public Citizen Awareness Platform · Verified Government & Regulated Schemes',
@@ -239,6 +251,12 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
       initiatives: 'सरकारी पहल',
       checkEligibilityCta: 'पात्रता जांचें',
     },
+    install: {
+      button: 'ऐप इंस्टॉल करें',
+      iosInstructions: 'Safari में Share टैप करें, फिर Add to Home Screen चुनें।',
+      browserInstructions: 'ब्राउज़र मेनू खोलें और Install app या Add to Home screen चुनें।',
+      dismiss: 'ठीक है',
+    },
     hero: {
       kicker: 'नागरिक जागरूकता मंच · सत्यापित सरकारी एवं विनियमित योजनाएं',
       title: 'डिजिटल बीमा एवं पेंशन योजना जागरूकता उपकरण',
@@ -358,6 +376,12 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
       advisor: 'AI ಸಹಾಯಕ',
       initiatives: 'ಉಪಕ್ರಮಗಳು',
       checkEligibilityCta: 'ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ',
+    },
+    install: {
+      button: 'ಆ್ಯಪ್ ಸ್ಥಾಪಿಸಿ',
+      iosInstructions: 'Safari ನಲ್ಲಿ Share ಒತ್ತಿ, ನಂತರ Add to Home Screen ಆಯ್ಕೆಮಾಡಿ.',
+      browserInstructions: 'ಬ್ರೌಸರ್ ಮೆನು ತೆರೆಯಿರಿ ಮತ್ತು Install app ಅಥವಾ Add to Home screen ಆಯ್ಕೆಮಾಡಿ.',
+      dismiss: 'ಸರಿ',
     },
     hero: {
       kicker: 'ನಾಗರಿಕ ಜಾಗೃತಿ ವೇದಿಕೆ · ಪರಿಶೀಲಿಸಿದ ಸರ್ಕಾರಿ ಮತ್ತು ನಿಯಂತ್ರಿತ ಯೋಜನೆಗಳು',

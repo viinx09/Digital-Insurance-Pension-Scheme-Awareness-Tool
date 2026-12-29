@@ -1,6 +1,7 @@
 import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
 import { TranslationBundle } from '../data/translations';
+import { InstallAppButton } from './InstallAppButton';
 import { PageId } from '../utils/pageNavigation';
 
 interface NavbarProps {
@@ -72,6 +73,8 @@ export function Navbar({ t, activePage, onNavigate }: NavbarProps) {
 
         {/* Zone 3: Single Primary Action + Mobile Menu Button */}
         <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+          <InstallAppButton t={t.install} />
+
           <button
             type="button"
             onClick={() => handleLinkClick('eligibility')}
